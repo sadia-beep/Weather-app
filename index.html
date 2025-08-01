@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>WEATHER APP</title>
+</head>
+<body style="margin:0; padding:0; background-size:cover; background-position:center; background-repeat:no-repeat; height:100vh; font-family:Arial, sans-serif;">
+ <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+  />
+<script>
+  var temp = +prompt("Curious about today’s weather? Enter the temperature in °C:");
+
+  if (temp > -89 && temp < 57) {  
+    if (temp < -40) {
+      document.write("<h1 style='text-align:center; font-size:40px; color:#003366; margin-top:40px;'>❄️ Severe Arctic Cold</h1>");
+      document.write("<img src='https://thumbs.dreamstime.com/b/winter-arctic-landscape-cold-frosty-weather-harsh-polar-climate-ice-hummocks-frozen-sea-view-snow-sunset-286829547.jpg'  class='animate__animated animate__rollIn' style='display:block; margin:20px auto; width:90%; max-width:400px; border-radius:20px; box-shadow:0 4px 12px rgba(0,0,0,0.5);  '>");
+      document.body.style.backgroundImage = "url('http://www.itsjustlight.com/wp-content/uploads/2014/08/arctic-nunavut-35.jpg')";
+    } else if (temp < -25) {
+      document.write("<h1 style='text-align:center; font-size:40px; color:#004080; margin-top:40px;'>🧊 Extreme Cold</h1>");
+      document.write("<img src='https://smartcdn.gprod.postmedia.digital/nexus/wp-content/uploads/2021/01/0119-td-xx-extreme-cold-4600-scaled.jpg' class='animate__animated animate__rollIn' style='display:block; margin:20px auto; width:90%; max-width:400px; border-radius:20px; box-shadow:0 4px 12px rgba(0,0,0,0.5);'>");
+      document.body.style.backgroundImage = "url('https://tse3.mm.bing.net/th/id/OIP.MBgnt_xeZfSX-HBGezItOgHaEK?pid=Api&P=0&h=220')";
+    }
+    else if (temp < 0) {
+      document.write("<h1 style='text-align:center; font-size:40px; color:navy; margin-top:40px;'>Cold</h1>");
+      document.write("<img src='https://tse2.mm.bing.net/th/id/OIP.lYH9vb-ObaE9If8RRKSiAgHaE8?pid=Api&P=0&h=220' class='animate__animated animate__rollIn' style='display:block; margin:20px auto; width:90%; max-width:400px; border-radius:20px; box-shadow:0 4px 12px rgba(0,0,0,0.5);'>");
+      document.body.style.backgroundImage = "url('https://wp.inews.co.uk/wp-content/uploads/2022/12/SEI_138390645.jpg')";
+    } else if (temp <= 20) {
+      document.write("<h1 style='text-align:center; font-size:40px; color:green; margin-top:40px;'>Cool Weather</h1>");
+      document.write("<img src='https://media.istockphoto.com/id/483785638/photo/fallen-leaf-covered-in-winter-frost.jpg?s=612x612&w=0&k=20&c=R3pt4LWAA3puB4pafpob8kGWo8VmXQ3mtUGCMGvNVjU=' class='animate__animated animate__rollIn' style='display:block; margin:20px auto; width:90%; max-width:400px; border-radius:20px; box-shadow:0 4px 12px rgba(0,0,0,0.5);'>");
+      document.body.style.backgroundImage = "url('https://www.thediaryofanomad.com/wp-content/uploads/2022/01/cool-weather-summer-vacations-usa-19.jpg')";
+    } else if (temp <= 35) {
+      document.write("<h1 style='text-align:center; font-size:40px; color:orange; margin-top:40px;'>Warm Weather</h1>");
+      document.write("<img src='https://s7d2.scene7.com/is/image/TWCNews/warm_weather_jpg' class='animate__animated animate__rollIn' style='display:block; margin:20px auto; width:90%; max-width:400px; border-radius:20px; box-shadow:0 4px 12px rgba(0,0,0,0.5);'>");
+      document.body.style.backgroundImage = "url('https://tripjive.com/wp-content/uploads/2025/02/Warm-Weather-Spring-Breaks-in-April-2.jpg')";
+    } else {
+      document.write("<h1 style='text-align:center; font-size:40px; color:red; margin-top:40px;'>🔥 Hot Weather</h1>");
+      document.write("<img src='https://tse4.mm.bing.net/th/id/OIP.6hALd9L1Ub9skYVIix4TpgHaIV?pid=Api&P=0&h=220' class='animate__animated animate__rollIn' style='display:block; margin:20px auto; width:90%; max-width:400px; border-radius:20px; box-shadow:0 4px 12px rgba(0,0,0,0.5);'>");
+      document.body.style.backgroundImage = "url('https://www.shutterstock.com/shutterstock/photos/2180966313/display_1500/stock-photo-hot-temperature-thermometer-on-yellow-sky-with-sun-shining-in-summer-show-higher-weather-concept-2180966313.jpg')";
+    }
+  } else {
+    document.write("<h1 style='text-align:center; font-size:40px; color:gray; margin-top:40px;'>Invalid Temperature! 🌡️<br>Please enter a value between -89°C and 56°C.</h1>");
+    document.write("<img src='https://content.presentermedia.com/files/clipart/00028000/28699/sad_worry_emoji_face_800_wht.jpg' class='animate__animated animate__rollIn' style='display:block; margin:20px auto; width:90%; max-width:400px; border-radius:20px; box-shadow:0 4px 12px rgba(0,0,0,0.5);'>");
+    document.body.style.backgroundColor = "#f8f8f8";
+  }
+</script>
+
+</body>
+</html>
